@@ -74,3 +74,34 @@ I interpreted the clients needs by identifying the application's functional requ
 How did you approach designing software? What techniques or strategies would you use in the future to analyze and design a similar software application?
 
 I approached the software design process by first reviewing the client's requirements and breaking them down into smaller components. From there, I evaluated operating systems, developed the class structure, and considered how the application would handle storage, memory, networking, and sercurity. In future projects, I would follow a similar approach while placing additional emphasis on documenting class relationships, testing individual components, and identifying potential design issues earlier in development. 
+
+
+
+
+# CS-255
+SNHU Computer Science 255
+
+
+Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
+
+The DriverPass system was created to try to fill in a void within the market that is designed to target people who is trying to learn how to drive a car. The DriverPass system would allow people to schedule everything needed to learn how to drive all in one area rather than needing multiple different platforms. It would cover practice questions, in-person, and digital classes, as well as on-hand practice driving. The client for this project was the owner of DriverPass and wanted to make it easier to get people driving safer.
+
+
+What did you do particularly well?
+
+I believe I was able to design the UML diagrams for this project rather well without having much problems, while getting all information needed from the DriverPas Interview Transcript provided.
+
+
+If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+
+One area I believe could have used some revisions is the UML diagrams, even though I believe I did rather well on them, I believe they could have been handled a bit better as well, with a little bit of color coding, with another area be the Business Requirements Document where I likely could have went into a little bit more detail regarding some of the requirements.
+
+
+How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?
+
+The Business Requirements Document is a good example of my interpretations of the user needs as it takes the direct requirements mentioned within transcript and gets it into a little bit easier of a space to read and understand. But I believe its important to do this to get a better idea of what the user is wanting and to be able to put it into writing prior to starting on the overall project. This is where the UML Diagrams come in at, as it can help determine where you can start when it comes down to creating the system.
+
+
+How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system?
+
+For starters, getting the pure requirements of the project in question is important as it helps build a strong foundation to the project, which can be further designed through a UML Diagram where you map out how everything is supposed to work before starting on the coding side of the project.
